@@ -2,4 +2,4 @@
 
 ## 目录
 
-- 使用说明
+- [模版命令](https://github.com/Koyamin/ECNUThesis-Undergraduate/wiki/模版命令)
