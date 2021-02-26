@@ -8,12 +8,12 @@ TeX / LaTeX 并不是一个单独的程序。如今的 TeX 系统由复杂的软
 
 |   | Windows | MacOS | Linux |
 | :-: | :----: | :----: | :----: |
-| TeX Live | √ | √ | √ |
+| TeX Live | √ |  | √ |
 | MacTeX | | √ | |
 | MikTeX | √ | √ | √ |
 | CTeX套装 | √ | | |
 
-- [TeX Live](https://www.tug.org/texlive/) 是由 TUG (TeX User Group，TeX 用户组) 发布的 TeX 发行版。TeX Live 可以在类 Unix / Linux、macOS 和 Windows 等不同的操作系统平台下安装使用，并且提供相当可靠的工作环境。
+- [TeX Live](https://www.tug.org/texlive/) 是由 TUG (TeX User Group，TeX 用户组) 发布的 TeX 发行版。TeX Live 可以在类 Unix / Linux 和 Windows 等不同的操作系统平台下安装使用，并且提供相当可靠的工作环境。
 
 - [MacTeX](https://www.tug.org/mactex/) 是 TeX Live 在 macOS 下的一个独立的发行版，除 TeX Live 之外还包含一些 Mac 专有的文档和程序。
 
