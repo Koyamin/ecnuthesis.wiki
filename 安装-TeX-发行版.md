@@ -4,6 +4,9 @@
 
 - [TeX 是什么](https://github.com/Koyamin/ECNUThesis-Undergraduate/wiki/安装-TeX-发行版#tex-是什么)
 - [TeX 发行版的获取与安装](https://github.com/Koyamin/ECNUThesis-Undergraduate/wiki/安装-TeX-发行版#tex-发行版的获取与安装)
+  - [Windows](https://github.com/Koyamin/ECNUThesis-Undergraduate/wiki/安装-TeX-发行版#windows)
+  - [MacOS](https://github.com/Koyamin/ECNUThesis-Undergraduate/wiki/安装-TeX-发行版#macos)
+  - [Linux](https://github.com/Koyamin/ECNUThesis-Undergraduate/wiki/安装-TeX-发行版#linux)
 
 ## TeX 是什么
 
