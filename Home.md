@@ -11,4 +11,3 @@
 - [使用模版编写论文](https://github.com/Koyamin/ECNUThesis-Undergraduate/wiki/使用模版编写论文)
 - [模版命令](https://github.com/Koyamin/ECNUThesis-Undergraduate/wiki/模版命令)
 - [模版依赖的宏包](https://github.com/Koyamin/ECNUThesis-Undergraduate/wiki/模版依赖的宏包)
-- [常见问题](https://github.com/Koyamin/ECNUThesis-Undergraduate/wiki/常见问题)
